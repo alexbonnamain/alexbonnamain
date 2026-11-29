@@ -3,11 +3,11 @@
 
 # 🧪 Bonnamain Engineering Lab
 
-### Software Engineering · Data Engineering · AI Engineering
+### Software Engineering · Python · Applied AI
 
-**PYTHON · SQL · SOFTWARE DEVELOPMENT · INTELLIGENT SYSTEMS**
+**SOFTWARE DEVELOPMENT · BACK-END SYSTEMS · SOFTWARE ARCHITECTURE**
 
-*Building reliable software, data-driven systems, and practical AI applications.*
+*Building reliable software, maintainable systems, and practical engineering solutions.*
 
 ### 🛠️ Development & Operating Systems
 
@@ -28,7 +28,8 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black)
 
 ---
 
@@ -40,15 +41,15 @@
 
 ## 👨‍💻 About Me
 
-I am a software developer and former technical instructor focusing on **Software Engineering, Data Engineering, and AI Engineering**.
+I am a software developer and former technical instructor focusing on **Python-based Software Engineering**, with a particular interest in back-end systems, software architecture, and applied artificial intelligence.
 
 My background includes back-end development, relational databases, system integration, process automation, computer networking, and technical education.
 
 My current technical focus is **Python and SQL**, supported by previous experience with PHP, MySQL, GNU/Linux, and Windows environments.
 
-Through the **Bonnamain Engineering Lab**, I strengthen my engineering skills by studying software architecture, building practical applications, exploring data processing, and applying automated testing.
+Through the **Bonnamain Engineering Lab**, I strengthen my engineering skills by studying software design, building practical applications, exploring system reliability, and applying automated testing.
 
-I am particularly interested in systems that combine reliable software engineering, structured data, and practical artificial intelligence.
+I also explore Data Engineering and Artificial Intelligence as complementary fields, particularly where they intersect with software development.
 
 **Engineering philosophy:** Understand the fundamentals, build maintainable systems, and validate results before adding complexity.
 
@@ -60,30 +61,32 @@ I am particularly interested in systems that combine reliable software engineeri
 |---|---|
 | 🐍 **Python Development** | Modular programming, automation, APIs, and testing |
 | ⚙️ **Software Engineering** | Software design, architecture, maintainability, and reliability |
+| 🌐 **Back-End Engineering** | REST APIs, application logic, integration, and error handling |
 | 🗄️ **Database Engineering** | SQL, MySQL, relational modeling, and data integrity |
-| 🔄 **Data Engineering** | Ingestion, transformation, validation, and data pipelines |
 | 🖥️ **Systems & Infrastructure** | GNU/Linux, Windows, networking, system administration, and automation |
-| 🛡️ **Software Quality** | Testing, error handling, security fundamentals, and documentation |
-| 🧠 **Machine Learning — Learning** | Statistics, data preparation, model fundamentals, and evaluation |
-| 🤖 **AI Engineering — Learning** | AI integration, LLMs, and intelligent applications |
+| 🛡️ **Software Quality** | Testing, code quality, security fundamentals, and documentation |
+| 🔄 **Data Engineering — Exploring** | Data ingestion, transformation, validation, and pipelines |
+| 🧠 **Applied AI — Exploring** | Machine Learning fundamentals, AI integration, and model evaluation |
 
-*These areas reflect a combination of established technical experience, current interests, and ongoing learning.*
+*These areas reflect existing technical experience, current development priorities, and ongoing learning.*
 
 ---
 
 ## 🎯 Currently Working Toward
 
-My current priority is developing a strong foundation in **Python-based Software Engineering**, with progressive specialization in Data Engineering and AI Engineering.
+My current priority is developing a strong foundation in **Software Engineering with Python**, with an emphasis on maintainable back-end applications and reliable software systems.
 
 **Technical priorities:**
 
-- 🐍 Advanced Python and software design
+- 🐍 Advanced Python, type hints, and modular design
 - 🌐 REST APIs and back-end architecture
-- 🗄️ SQL and relational database systems
-- 🧪 Automated testing and software quality
-- 🔄 Data processing and reliable pipelines
-- ☁️ Docker, deployment, and cloud fundamentals
-- 🧠 Machine Learning and applied AI fundamentals
+- 🗄️ SQL, PostgreSQL, and database design
+- 🧪 Automated testing and code quality
+- ⚙️ Software architecture and design principles
+- 📦 Docker and reproducible environments
+- 🔄 Continuous integration and deployment fundamentals
+- 📊 Logging, debugging, and observability
+- 🧠 Applied AI and Machine Learning experimentation
 
 **Objective:** Design, build, test, and maintain reliable software systems with clear architecture, reproducible execution, and documented technical decisions.
 
@@ -128,6 +131,8 @@ For each project, include:
 </div>
 
 I use AI tools to support technical research, learning, debugging, code review, and architectural exploration.
+
+Beyond AI-assisted development, I explore Artificial Intelligence as a personal engineering interest, focusing on practical experimentation, Machine Learning fundamentals, and the integration of intelligent capabilities into software systems.
 
 AI-generated suggestions require independent understanding, technical validation, and appropriate testing.
 
