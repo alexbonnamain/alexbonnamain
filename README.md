@@ -5,22 +5,25 @@
 
 ### Software Engineering · Data Engineering · AI Engineering
 
-**PYTHON · SQL · SOFTWARE ARCHITECTURE · ARTIFICIAL INTELLIGENCE**
+**PYTHON · SQL · SOFTWARE DEVELOPMENT · INTELLIGENT SYSTEMS**
 
-*Reliable Software · Data Pipelines · Intelligent Applications*
+*Building reliable software, data-driven systems, and practical AI applications.*
+
+### 🛠️ Development & Operating Systems
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![Windows 11](https://img.shields.io/badge/Windows_11-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
+![GNU/Linux](https://img.shields.io/badge/GNU%2FLinux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### 🗄️ Databases & Tools
+
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-**💾 DATABASES & DEVELOPMENT**
-
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-**📚 CURRENTLY LEARNING**
+### 📚 Currently Learning
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -37,15 +40,17 @@
 
 ## 👨‍💻 About Me
 
-I am a software developer and former technical instructor transitioning toward **Software Engineering, Data Engineering, and AI Engineering**.
+I am a software developer and former technical instructor focusing on **Software Engineering, Data Engineering, and AI Engineering**.
 
 My background includes back-end development, relational databases, system integration, process automation, computer networking, and technical education.
 
-I work primarily with **Python and SQL**, building on previous experience with PHP, MySQL, GNU/Linux, and Windows environments.
+My current technical focus is **Python and SQL**, supported by previous experience with PHP, MySQL, GNU/Linux, and Windows environments.
 
-Through the **Bonnamain Engineering Lab**, I develop practical software engineering skills, exploring software architecture, automated testing, system reliability, data processing, and applied artificial intelligence.
+Through the **Bonnamain Engineering Lab**, I strengthen my engineering skills by studying software architecture, building practical applications, exploring data processing, and applying automated testing.
 
-**Engineering philosophy:** Build reliable software, understand its foundations, and validate technical decisions through practical experimentation.
+I am particularly interested in systems that combine reliable software engineering, structured data, and practical artificial intelligence.
+
+**Engineering philosophy:** Understand the fundamentals, build maintainable systems, and validate results before adding complexity.
 
 ---
 
@@ -53,66 +58,63 @@ Through the **Bonnamain Engineering Lab**, I develop practical software engineer
 
 | Area | Technical Focus |
 |---|---|
-| 🐍 **Python Engineering** | Automation, APIs, modular programming, and testing |
-| ⚙️ **Software Engineering** | Software design, architecture, and maintainability |
+| 🐍 **Python Development** | Modular programming, automation, APIs, and testing |
+| ⚙️ **Software Engineering** | Software design, architecture, maintainability, and reliability |
 | 🗄️ **Database Engineering** | SQL, MySQL, relational modeling, and data integrity |
-| 🔄 **Data Engineering** | Data ingestion, transformation, validation, and pipelines |
-| 🐧 **Linux & Infrastructure** | Operating systems, networking, and automation |
-| 🛡️ **Software Quality** | Testing, reliability, security, and documentation |
-| 🧠 **Machine Learning — Learning** | Statistical fundamentals, model training, and evaluation |
+| 🔄 **Data Engineering** | Ingestion, transformation, validation, and data pipelines |
+| 🖥️ **Systems & Infrastructure** | GNU/Linux, Windows, networking, system administration, and automation |
+| 🛡️ **Software Quality** | Testing, error handling, security fundamentals, and documentation |
+| 🧠 **Machine Learning — Learning** | Statistics, data preparation, model fundamentals, and evaluation |
 | 🤖 **AI Engineering — Learning** | AI integration, LLMs, and intelligent applications |
 
-*These areas combine existing technical experience with ongoing learning and practical experimentation.*
+*These areas reflect a combination of established technical experience, current interests, and ongoing learning.*
 
 ---
 
-## 🎯 Currently Learning & Building
+## 🎯 Currently Working Toward
 
-My current focus is developing strong software engineering foundations with Python while exploring data-intensive and AI-enabled applications.
+My current priority is developing a strong foundation in **Python-based Software Engineering**, with progressive specialization in Data Engineering and AI Engineering.
 
 **Technical priorities:**
 
-- 🐍 Python software development
-- ⚙️ Software architecture and design
-- 🌐 REST APIs and system integration
-- 🗄️ SQL and relational databases
-- 🧪 Automated testing and code quality
-- 🐧 Linux and development infrastructure
-- ☁️ Docker and cloud fundamentals
-- 🧠 Machine Learning and applied AI
+- 🐍 Advanced Python and software design
+- 🌐 REST APIs and back-end architecture
+- 🗄️ SQL and relational database systems
+- 🧪 Automated testing and software quality
+- 🔄 Data processing and reliable pipelines
+- ☁️ Docker, deployment, and cloud fundamentals
+- 🧠 Machine Learning and applied AI fundamentals
 
-**My objective:** Design, build, test, and maintain reliable software systems with clear architecture and reproducible results.
+**Objective:** Design, build, test, and maintain reliable software systems with clear architecture, reproducible execution, and documented technical decisions.
 
 ---
 
 <!--
-
 ENGINEERING PROJECTS — PLACEHOLDER
 
-Project repositories are published when
-validated development work becomes available.
+Project repositories are published when validated
+development work becomes available.
 
-Include:
-- Project name and engineering objective
-- Architecture and technical decisions
+For each project, include:
+- Engineering problem and objective
+- Architecture and design decisions
 - Technologies actually implemented
-- Tests and reproducible execution
+- Automated tests and reproducible execution
 - Verified repository link
-
 -->
 
 ## 🏗️ Engineering Principles
 
 | Principle | Engineering Approach |
 |---|---|
-| ✅ **Correctness** | Verify expected software behavior |
-| 🧩 **Simplicity** | Avoid unnecessary complexity |
-| 🛠️ **Maintainability** | Write readable and modular code |
-| 🛡️ **Security** | Protect systems and sensitive information |
-| 🔄 **Reliability** | Handle failures predictably |
-| 🧪 **Testability** | Validate implementations with automated tests |
-| 📊 **Observability** | Understand system behavior and failures |
-| 📖 **Documentation** | Explain decisions, assumptions, and limitations |
+| ✅ **Correctness** | Verify behavior against defined requirements |
+| 🧩 **Simplicity** | Avoid unnecessary abstractions and complexity |
+| 🛠️ **Maintainability** | Favor readable, modular, and testable code |
+| 🛡️ **Security** | Protect credentials, permissions, and sensitive information |
+| 🔄 **Reliability** | Handle failures and unexpected conditions predictably |
+| 🧪 **Testing** | Validate important behavior through automated tests |
+| 📊 **Observability** | Make system behavior and failures understandable |
+| 📖 **Documentation** | Record assumptions, limitations, and technical decisions |
 
 ---
 
@@ -121,13 +123,13 @@ Include:
 <div align="center">
 
 [![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://chatgpt.com/)
-[![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/)
+[![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/)
 
 </div>
 
-AI tools support my technical research, learning, debugging, code review, and architectural exploration.
+I use AI tools to support technical research, learning, debugging, code review, and architectural exploration.
 
-AI-generated suggestions are not automatically correct. Every solution requires independent understanding, validation, and testing.
+AI-generated suggestions require independent understanding, technical validation, and appropriate testing.
 
 **Artificial Intelligence supports engineering judgment. It does not replace it.**
 
