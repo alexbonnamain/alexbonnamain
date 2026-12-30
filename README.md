@@ -1,148 +1,103 @@
- <div align="center">
+<div align="center">
 
-# 🧪 Bonnamain Security Lab
+# ⚙️ Bonnamain Electromechanics Lab
 
-### Blue Team · Detection Engineering · Threat Hunting
+### Electromechanics · Industrial Maintenance · Industrial Automation
 
-**SECURITY MONITORING · NETWORK DEFENSE · PYTHON SECURITY AUTOMATION**
+**ELECTRICAL SYSTEMS · MECHANICAL SYSTEMS · EMBEDDED SYSTEMS**
 
-*Understanding systems, investigating threats, and engineering practical defensive solutions.*
+*Understanding machines, solving problems, and building practical solutions.*
 
-### 🛠️ Programming & Operating Systems
+### 🛠️ Technical Background
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![GNU/Linux](https://img.shields.io/badge/GNU%2FLinux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![FreeBSD](https://img.shields.io/badge/FreeBSD-AB2B28?style=for-the-badge&logo=freebsd&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
-
-### 🌐 Security Foundations
-
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-263238?style=for-the-badge)
-![Network Security](https://img.shields.io/badge/Network_Security-284B63?style=for-the-badge)
-![Systems Security](https://img.shields.io/badge/Systems_Security-3D405B?style=for-the-badge)
-![Security Automation](https://img.shields.io/badge/Security_Automation-306998?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### 📚 Current Study & Lab Focus
+### 📚 Learning Roadmap
 
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-ED1C24?style=for-the-badge)
-![Sigma](https://img.shields.io/badge/Sigma-3949AB?style=for-the-badge)
-![YARA](https://img.shields.io/badge/YARA-455A64?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Suricata](https://img.shields.io/badge/Suricata-DB5D3B?style=for-the-badge)
-![Ghidra](https://img.shields.io/badge/Ghidra-B71C1C?style=for-the-badge)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![PLC](https://img.shields.io/badge/PLC-34495E?style=for-the-badge)
+![Ladder](https://img.shields.io/badge/Ladder_Logic-2E7D32?style=for-the-badge)
+![Structured Text](https://img.shields.io/badge/Structured_Text-455A64?style=for-the-badge)
+![FreeCAD](https://img.shields.io/badge/FreeCAD-418FDE?style=for-the-badge&logo=freecad&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
 
 ---
 
-`OBSERVE` → `INVESTIGATE` → `DETECT` → `VALIDATE` → `IMPROVE`
+`UNDERSTAND` → `DESIGN` → `BUILD` → `MEASURE` → `VALIDATE`
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍🔧 About Me
 
-I am a software developer with a technical background in **Python, back-end development, GNU/Linux, FreeBSD, computer networking, and software engineering**, now directing my professional development toward **defensive cybersecurity**.
+I am an electromechanics student at SENAI with a technical
+background in Python, GNU/Linux, FreeBSD, software development,
+and computer networking.
 
-My primary areas of interest are **Blue Team operations, Detection Engineering, and Threat Hunting**. I am particularly interested in understanding how operating systems and networks behave, investigating suspicious activity, and translating technical findings into reliable detection logic and security automation.
+My professional interests include industrial maintenance,
+electrical and mechanical systems, industrial automation,
+and embedded systems.
 
-I also study **Malware Analysis and Digital Forensics** as complementary disciplines, with an emphasis on understanding malicious behavior and improving defensive visibility.
-
-Through the **Bonnamain Security Lab**, I am developing practical, independently reproducible security projects using controlled environments, synthetic data, documented assumptions, and testable results. My software engineering background informs how I approach security tools: favoring clarity, maintainability, testing, and evidence over unnecessary complexity.
-
-**Security philosophy:** Understand the system, investigate the evidence, validate the detection, and document the limitations.
-
----
-
-## 🧩 Defensive Security Focus
-
-| Area | Technical Focus |
-|---|---|
-| 🛡️ **Blue Team & SOC** | Security monitoring, event triage, log analysis, and incident investigation fundamentals |
-| 🎯 **Threat Hunting** | Hypothesis-driven investigation, suspicious behavior analysis, and MITRE ATT&CK mapping |
-| 📡 **Detection Engineering** | Detection logic, event normalization, rule validation, and false-positive analysis |
-| 🐍 **Python Security Automation** | Log parsing, indicator extraction, workflow automation, and defensive tooling |
-| 🐧 **Linux & FreeBSD Security** | Processes, services, permissions, auditing, system logs, and host-level visibility |
-| 🌐 **Network Security** | TCP/IP, wired and wireless networks, packet analysis, and network telemetry |
-| 🔬 **Malware Analysis — Learning** | Static and dynamic analysis fundamentals, file behavior, YARA, and reverse engineering concepts |
-| 🧪 **DFIR — Learning** | Evidence handling, forensic artifacts, investigative workflows, and documentation |
-| ⚙️ **Software Engineering** | Modular code, automated testing, version control, reliability, and reproducibility |
-
-*This table describes a combination of existing technical foundations, career direction, and active learning—not a claim of professional expertise in every listed discipline.*
+My goal is to connect computing with real-world industrial
+applications through practical, documented, and reproducible
+projects.
 
 ---
 
-## 🎯 Currently Working Toward
+## 🎓 Education
 
-My current goal is to build **practical, evidence-based capabilities in Blue Team operations**, with **Detection Engineering** as my primary specialization and **Threat Hunting** as a core investigative skill.
+**Technical Program in Electromechanics — SENAI**
 
-**Technical priorities:**
-
-- 🛡️ Security event triage, SIEM concepts, and incident investigation workflows
-- 📡 Detection logic, Sigma-style rules, detection testing, and false-positive reduction
-- 🎯 Hypothesis-driven Threat Hunting and MITRE ATT&CK technique mapping
-- 🐍 Python for parsers, log normalization, indicator extraction, and security automation
-- 🐧 Linux and FreeBSD auditing, system logs, and endpoint telemetry
-- 🌐 TCP/IP analysis, PCAP investigation, and network detection fundamentals
-- 🔬 Malware Analysis fundamentals, YARA, and safe analysis environments
-- 🧪 Digital forensics fundamentals and defensible evidence handling
-- 📊 Clear reports, reproducible experiments, and documented detection limitations
-
-**Objective:** Build, test, and document defensive capabilities that turn observable evidence into actionable security findings.
+Brazil | Enrolled
 
 ---
+
+## 🎯 Current Learning Objectives
+
+- Electrical and mechanical fundamentals
+- Industrial maintenance and fault diagnosis
+- Electrical motors and control systems
+- PLC programming: Ladder Logic and Structured Text
+- Embedded systems with C and C++
+- Industrial instrumentation
+- Mechanical design with FreeCAD
+- Python for industrial applications
+
+---
+
+## 🧪 Laboratory Projects
+
+Practical projects are being developed as part of my
+technical education and independent studies.
 
 <!--
-SECURITY PROJECTS — PUBLICATION PLACEHOLDER
+Publish only implemented and verified projects.
 
-Do not list a planned project as completed.
-Add only repositories with verified, shareable implementations.
-
-Potential project directions (not published deliverables):
-- Phishing Triage BR: explainable phishing email triage using synthetic samples
-- FreeBSD Detection Engine: host auditing and detection validation in a lab
-- Wireless Threat Sentinel: offline PCAP-based wireless anomaly analysis
-
-For each published project, document:
-- Defensive problem and threat model
-- Lab boundaries, synthetic datasets, and authorization
-- Architecture and detection logic
-- Reproducible setup and safe execution
-- Positive and negative test cases
-- Evidence, false positives, and known limitations
-- License and responsible-use notes
+Each project should include:
+- Technical objectives
+- Safety requirements
+- Diagrams and specifications
+- Implementation
+- Testing and measurements
+- Results and limitations
+- References and license
 -->
-
-## 🏗️ Security Engineering Principles
-
-| Principle | Engineering Approach |
-|---|---|
-| 🔎 **Evidence First** | Distinguish observed facts from assumptions and hypotheses |
-| 🎯 **Detection Quality** | Evaluate expected behavior, false positives, and detection limitations |
-| 🧪 **Reproducibility** | Use controlled labs, synthetic datasets, and repeatable tests |
-| 🛡️ **Defensive Purpose** | Build for investigation, visibility, resilience, and authorized testing |
-| 🧩 **Clarity** | Prefer understandable logic and explicit assumptions over unnecessary complexity |
-| 🛠️ **Maintainability** | Keep parsers, tools, and rules readable, modular, and testable |
-| 🔐 **Confidentiality** | Never publish employer data, sensitive artifacts, credentials, or internal procedures |
-| 📖 **Documentation** | Explain methodology, validation, trade-offs, and unresolved questions |
 
 ---
 
-## 🤖 AI-Assisted Security Engineering
+## 🏗️ Technical Principles
 
-<div align="center">
+Safety first. Strong fundamentals. Practical problem-solving.
+Measurement, validation, and clear documentation.
 
-[![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://chatgpt.com/)
-[![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/)
-
-</div>
-
-I use AI-assisted tools to support learning, technical research, documentation, code review, debugging, and the exploration of defensive engineering approaches.
-
-Security findings, detection rules, code, and AI-generated explanations require **independent verification**, appropriate tests, and careful handling of sensitive information. Confidential operational material must not be submitted to unapproved tools.
-
-**AI can support security analysis. Evidence and human judgment remain essential.**
+AI-assisted tools support my learning and development,
+but independent verification and human judgment remain essential.
 
 ---
 
@@ -160,4 +115,3 @@ Security findings, detection rules, code, and AI-generated explanations require 
 **but the decline of natural human intelligence."**
 
 </div>
-
